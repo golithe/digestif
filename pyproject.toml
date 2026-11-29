@@ -16,7 +16,7 @@ dev = [
     "ruff==0.17.6",
     "ty==0.0.107",
     "pytest==9.2.0",
-    "zizmor==1.32.0",
+    "zizmor==1.33.0",
 ]
 
 [tool.pytest.ini_options]
