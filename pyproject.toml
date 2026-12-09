@@ -7,7 +7,7 @@ dependencies = [
     "resend==2.56.2",
     "beautifulsoup4==4.15.0",
     "requests==2.34.2",
-    "mistralai==3.10.0",
+    "mistralai==3.11.0",
     "feedparser==6.0.14",
 ]
 
