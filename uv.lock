@@ -237,7 +237,7 @@ requires-dist = [
     { name = "feedparser", specifier = "==6.0.14" },
     { name = "mistralai", specifier = "==3.12.0" },
     { name = "requests", specifier = "==2.34.2" },
-    { name = "resend", specifier = "==2.57.1" },
+    { name = "resend", specifier = "==2.58.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -628,15 +628,15 @@ wheels = [
 
 [[package]]
 name = "resend"
-version = "2.57.1"
+version = "2.58.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "requests" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/78/88/4bf1cd9402a28cba548f73f285ac11290d38dc7a26581f451f1e492cdbe0/resend-2.57.1.tar.gz", hash = "sha256:7230eec0eeccc9ac46333f2a5a4d9603d9db4907de81d33661c5a7e43455a61f", size = 89488, upload-time = "2026-12-09T22:10:16.432Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1b/73/38cb392f81443b6ad678289bad7d5d72eac5297e36cf68383bcfa59209a4/resend-2.58.0.tar.gz", hash = "sha256:593d50227bc9283712b8947879efb8844421cec88d1a97dbc8e371251db4c4b6", size = 89872, upload-time = "2026-12-14T18:41:42.899Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/64/1a5b334e3120fb6744506d461b68492e0bfdb8c033f072488e4cd3bf1c0c/resend-2.57.1-py3-none-any.whl", hash = "sha256:e4cdd03536b5d7189f51f0801b82e26c41391b37de524149cf568d0f3b8cd6a8", size = 130480, upload-time = "2026-12-09T22:10:15.096Z" },
+    { url = "https://files.pythonhosted.org/packages/69/ab/4609bb8412ef00787c387af4e6e4ef19369997b4617a03a057a9acefe6dc/resend-2.58.0-py3-none-any.whl", hash = "sha256:b77117459437d698c84309a53e614a54b984ff031928957b9539650b5051c328", size = 130898, upload-time = "2026-12-14T18:41:41.711Z" },
 ]
 
 [[package]]
